@@ -1,15 +1,8 @@
-# 🖼️ Morrow — Native macOS Wallpaper Browser
+# Morrow
 
-<p align="center">
-  <img src="Morrow/Assets.xcassets/AppIcon.appiconset/icon_128x128.png" width="128" height="128" alt="Morrow app icon" />
-</p>
+A native macOS wallpaper browser powered by Unsplash. Search and apply wallpapers directly from your menu bar.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/macOS-14.0+-blue" alt="macOS 14 or later" />
-  <img src="https://img.shields.io/badge/Swift-5.0-orange" alt="Swift 5.0" />
-  <img src="https://img.shields.io/badge/UI-SwiftUI-blue" alt="SwiftUI" />
-  <img src="https://img.shields.io/badge/Images-Wallhaven%20%7C%20Pixabay-green" alt="Wallhaven and Pixabay sources" />
-</p>
+The full documentation lives in [`Morrow v1.2/README.md`](Morrow%20v1.2/README.md), with release notes and a privacy policy alongside it.
 
 **Morrow** is a native macOS app for finding, organizing, and setting desktop wallpapers. Choose Wallhaven for public SFW results in its General category only (excluding Anime and People), or choose Pixabay and search with your own API key. Preview the quality and dimensions of the image Morrow can apply, compare source details when available, organize favorites into collections, keep images offline, and set a wallpaper across connected displays.
 
@@ -131,3 +124,5 @@ Morrow leaves files from previous versions untouched. Existing Wikimedia Commons
 ## 🤝 Credits
 
 Designed and developed by [**Viperwraith47**](https://github.com/viperwraith47). Images are discovered through Wallhaven or Pixabay; existing Wikimedia Commons items remain supported. Morrow identifies the provider and shows available creator, source, and rights information.
+
+**Tags:** `swift`, `swiftui`, `macos`, `wallpaper`, `unsplash`, `images`
